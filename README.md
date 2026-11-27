@@ -1,6 +1,6 @@
 # Cisco Phase 4
 
-Python examples for architecture, OOP, SOLID, design patterns, request tracing, and OpenAPI-first development.
+Python examples for architecture, OOP, SOLID, design patterns, request tracing, database design, and OpenAPI-first development.
 
 ## Lessons
 
@@ -10,9 +10,11 @@ Python examples for architecture, OOP, SOLID, design patterns, request tracing, 
 - `OOPS_SOLID`: Runnable inheritance, overriding, abstraction, polymorphism, and SOLID examples.
 - `Design_Patterns`: Singleton, simple factory, and MVC examples.
 - `logging_trace_id`: FastAPI request logging with a per-request trace ID.
+- `database_lessons`: SQL command groups and normalization (2NF/3NF) notes; no database setup commands are run.
+- `mysql_employee_api`: Layered FastAPI + SQLAlchemy + MySQL CRUD API and Alembic migrations.
 - `openapi_first`: OpenAPI contract and a FastAPI implementation.
 
-The standalone MySQL/SQL lessons and MongoDB installation instructions are intentionally omitted. MongoDB remains only as a dummy repository option in the factory example.
+MySQL and MongoDB installation guides are intentionally omitted. SQL lessons and the MySQL-backed CRUD project are included; MongoDB remains only as a dummy repository option in the factory example.
 
 ## Setup
 
