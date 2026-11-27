@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    <style>
+        body { font-family: sans-serif; margin: 2rem; }
+        table { border-collapse: collapse; width: min(100%, 900px); }
+        th, td { border: 1px solid #888; padding: 0.75rem; text-align: left; }
+        th { background: #193b5a; color: white; }
+        tr:nth-child(even) { background: #eef2f4; }
+    </style>
+</head>
+<body>
+    <h1>Employee Management System</h1>
+    <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Department</th><th>Salary</th></tr></thead>
+        <tbody>
+            {% for employee in employees %}
+            <tr>
+                <td>{{ employee.id }}</td><td>{{ employee.name }}</td>
+                <td>{{ employee.department }}</td><td>{{ employee.salary }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
