@@ -4,4 +4,4 @@ __pycache__/
 .venv/
 venv/
 .env
-logging_trace_id/logs/*.log
+*/logs/*.log
